@@ -11,3 +11,28 @@ nav{width:100%;max-width:1600px;padding:18px clamp(18px,3vw,48px);gap:16px}.bran
 
 /* Floating homepage copy: no visible panel or overlay. */
 .hero:after{display:none}.hero .floating-copy{background:transparent;border:0;box-shadow:none;padding:0;margin:0;text-shadow:0 2px 8px #07150e,0 0 18px #07150e}.hero .floating-copy .btn{text-shadow:none}.hero .hero-content{background:transparent;border:0;box-shadow:none}.hero .floating-copy h1{margin-top:0}
+
+/* Upcoming products: collection previews and home feature. */
+.upcoming-section{background:linear-gradient(180deg,#0e231a,#1a3327);border-top:4px double #b99757}
+.upcoming-intro{max-width:760px}
+.upcoming-intro .upcoming-notice{font-size:14px;line-height:1.6;color:#ead5af;margin:16px auto 0;max-width:620px}
+.upcoming-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:42px 0 0}
+.upcoming-card{--accent:#c4ac7e;min-width:0;display:flex;flex-direction:column;position:relative;background:linear-gradient(140deg,#253f31,#14291f);border:1px solid #947749;border-top:3px solid var(--accent);border-radius:10px;padding:30px 26px 25px;box-shadow:0 12px 28px #07160e66;overflow:hidden}
+.upcoming-card.flight{--accent:#ebc58a}
+.upcoming-card.quest{--accent:#b7c6a1}
+.upcoming-card.rhinestone{--accent:#d8aac4}
+.upcoming-card.hoard{--accent:#d6be77}
+.upcoming-card.vault{--accent:#bdaed6}
+.upcoming-card.sips{--accent:#d9a98d}
+.upcoming-category{color:var(--accent);text-transform:uppercase;font-size:11px;letter-spacing:.12em;font-weight:700;margin-bottom:14px}
+.upcoming-card h3{font-size:clamp(24px,2.5vw,32px);color:#fff2d7;margin:0 0 12px}
+.upcoming-card p{font-size:15px;line-height:1.65;color:#e8dcc2;margin:0}
+.upcoming-cta{text-align:center;margin:35px 0 0}
+.upcoming-cta .btn,.home-collection .btn{background:#e9c88e;color:#192f23;border:3px double #9c743b}
+.home-collection{border-top:4px double #b99757;background:radial-gradient(ellipse at 15% 35%,#294536,#10251c 75%)}
+.home-collection-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:36px;align-items:center}
+.home-collection h2{margin:10px 0 14px}
+.home-collection p{max-width:670px;margin:0}
+.home-collection .btn{white-space:normal;text-align:center}
+@media(max-width:900px){.upcoming-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-collection-inner{grid-template-columns:1fr;gap:24px}.home-collection .btn{justify-self:start}}
+@media(max-width:560px){.upcoming-grid{grid-template-columns:1fr;gap:16px;margin-top:28px}.upcoming-card{padding:25px 22px}.home-collection .btn{justify-self:stretch}}
